@@ -52,7 +52,7 @@
 | Frontend | JavaScript, TypeScript, React, JSP, jQuery, AUIGrid, SpreadJS |
 | AI | Python, LangChain, Claude, Ollama, Whisper, MCP |
 | 도구 | Git, Gitea, SVN, Gradle, Maven, IntelliJ IDEA, Cursor |
-| Cloud · DevOps | GCP (GKE, Cloud Run, Cloud SQL, Compute Engine, IAM, Monitoring), Docker, Terraform, GitHub Actions CI/CD, Cloudflare Workers/Pages |
+| 인프라 · CI/CD | GCP (GKE, Cloud Run, Cloud SQL, Compute Engine, IAM, Monitoring), Docker, Terraform, GitHub Actions CI/CD, Cloudflare Workers/Pages |
 
 <br>
 
